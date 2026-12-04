@@ -28,7 +28,11 @@ Range: Ready Award Collection, Modular Awards (3D-printed base plus acrylic inse
 
 - Category: corporate awards and recognition, designed and made in Nigeria.
 - Status-quo alternatives: generic bulk trophies and plaques (the blog's "Ojuelegba" reference) and imported awards. [BLOG: custom-awards-vs-off-the-shelf]
-- Named competitors: [TBD, need input]
+- Competitors [TA-2026-12-04]:
+  - Established Lagos award manufacturers, e.g. Excellence Awards International.
+  - Generic award vendors in Mushin and Shomolu: many sellers, similar catalogue designs. This matches the blog's "Ojuelegba" bulk-trophy point. [BLOG]
+- Their prices, lead times and quality are not researched. Do not make comparative claims about them [TBD].
+- How to win without naming them: Meta4-designed (not catalogue stock), a flat price with branding included, ready in 24 to 72 hours, and the studio behind the Red Bull, UBA and Carry1st awards.
 
 ## Differentiators (sourced)
 

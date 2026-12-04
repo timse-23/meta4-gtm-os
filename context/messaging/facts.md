@@ -74,6 +74,7 @@ Not cleared until approved: Comicade, Lagos State Government, Ogun State Governm
 - No em dashes (repo rule).
 
 ### Never in copy
+- Competitor names (Excellence Awards International) or attacks on Mushin and Shomolu vendors. Contrast with "generic catalogue trophies" at most.
 - Staff names, registration number, internal product codes, internal tools.
 
 ## Voice notes

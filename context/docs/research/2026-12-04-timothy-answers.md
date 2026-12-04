@@ -18,4 +18,6 @@ Cite as `[TA-2026-12-04]`. Given in chat in reply to the open questions after th
 3. Red Bull, UBA, Carry1st, Heirs and Huawei are past clients and approved as social proof. Approved claims: proudly made in Nigeria, high quality.
 4. Run the A/B test (or test campaigns) in batches of leads and compare before scaling.
 
-Still unknown: named competitors [TBD]. (The earlier December cutoff question is answered above: no cutoff.)
+5. Competitors: established Lagos award manufacturers such as Excellence Awards International, and the many generic award vendors in Mushin and Shomolu.
+
+(The earlier December cutoff question is answered above: no cutoff.)
