@@ -4,6 +4,19 @@ Sources: [INT-DOC] (local only) and [WEB]/[BLOG] in `context/docs/research/`. No
 
 **Decision (2026-12-04, Timothy): segment 1, corporate HR / People, is the first target for the -ember season push.**
 
+## Recommendation (2026-12-04, Claude; Timothy asked for a suggestion)
+
+Keep corporate HR as the primary segment, and run it as a two-cell experiment against event and awards organisers. Both cells get the same offer (NGN 20,000 per award, ready in 24 to 72 hours, no minimum [TA-2026-12-04]); only the buyer and the moment change.
+
+| Cell | Segment | Why it may win | Angle | Watch metric |
+|---|---|---|---|---|
+| A (primary) | Corporate HR / People at mid to large Lagos employers | Year-end staff awards and long-service recognition repeat every year; a fixed price per award makes budgeting simple | "Your end-of-year awards, branded, in 72 hours" | Positive reply rate, meetings booked |
+| B (test) | Event and awards organisers, associations, agencies running December award nights | Last-minute timelines are their default (the Red Bull testimonial: "just days to go" [WEB]); 24 to 72 hours beats 2 to 3 weeks | "Awards for your December event without the design wait" | Positive reply rate, time to first order |
+
+Why not lead with the others: brands running competitions (segment 3) mostly want statement trophies, which stay custom; B2G procurement is slow for a December window; schools are on holiday; IWD is in March.
+
+Decision rule (HYPOTHESIS, set before launch): after [TBD] sends per cell, keep the cell with the higher positive reply rate as the January default and move the other to a smaller test. Volumes depend on sending capacity [TBD].
+
 Geography: Nigeria first, Lagos-led; West Africa possible. [WEB FAQ]
 
 ## Primary: corporate HR / People (segment 1)
@@ -27,6 +40,6 @@ Geography: Nigeria first, Lagos-led; West Africa possible. [WEB FAQ]
 ## Open questions for segment 1
 
 - Company size range and headcount to target?
-- Typical order size and budget per award?
+- Typical order size? (Price per Ready Made award is known: NGN 20,000 [TA-2026-12-04].)
 - Who signs off: HR, Internal Comms, procurement?
 - Any past Ready Made Awards buyers to learn from?

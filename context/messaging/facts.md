@@ -1,9 +1,9 @@
 # Meta4 Solutions: Authorized Copy Facts
 
 > The ONLY source of names, numbers and claims for prospect-facing copy (`/campaign-copy` FACTS GATE). Anything not listed here renders as a placeholder, never from memory.
-> Every row below is sourced but **PENDING APPROVAL**. Nothing is cleared for outbound until a named approver and date are filled in.
+> Approver for now: **Timothy Aderogba** [TA-2026-12-04]. Rows marked APPROVED came directly from him. Rows marked pending need his sign-off before outbound.
 
-**Last updated:** 2026-12-04 by Claude (draft from [INT-DOC] and [WEB]/[BLOG], see `context/docs/research/`; [INT-DOC] is kept local only and is not in the public repo)
+**Last updated:** 2026-12-04 by Claude (price, lead time, MOQ and sender from [TA-2026-12-04]; rest drafted from [INT-DOC] and [WEB]/[BLOG], see `context/docs/research/`; [INT-DOC] is kept local only and is not in the public repo)
 
 ---
 
@@ -11,9 +11,9 @@
 
 | Field | Value |
 |---|---|
-| Sender name(s) | [TBD] |
-| Title | [TBD] |
-| Signature format | [TBD] |
+| Sender name(s) | Timothy Aderogba [TA-2026-12-04] |
+| Title | GTM Systems / Operations Engineer, Meta4 Solutions [TA-2026-12-04] |
+| Signature format | Timothy Aderogba / GTM Systems & Operations Engineer / Meta4 Solutions / createyourmeta-iv.com (draft layout, confirm) |
 | Sender persona notes | [TBD] |
 
 ## What we do (locked value prop) - PENDING
@@ -31,13 +31,16 @@ Framing decision (2026-12-04, Timothy): position Ready Made Awards as **fast-tra
 |---|---|---|---|
 | Made in Nigeria | "made from scratch in Nigeria to global standards, with no import costs or customs fees" | [WEB] | pending |
 | Consistent quality | "the same quality whether you order one or a hundred" | [WEB] (paraphrase of "Irrespective of order quantities...") | pending |
-| MOQ | "no minimum order on most products" | [WEB FAQ] (confirm for Ready Made Awards) | pending |
+| MOQ (Ready Made) | "no minimum order: order one award or a hundred" | [TA-2026-12-04], [WEB FAQ] | APPROVED Timothy 2026-12-04 |
 | Red Bull | "4 custom trophies for Red Bull Half Court Lagos, delivered on a few days' notice" | [WEB], [BLOG] | pending |
 | Huawei | "functional Made-in-Nigeria souvenirs for Huawei Day Nigeria 2025" | [BLOG] (unit count is internal only) | pending |
 | Carry1st | "official creative manufacturing partner for the Carry1st Africa Cup 2026" | [BLOG] | pending |
 | UBA | "Map of Africa awards for UBA's 75th anniversary" | [BLOG] | pending |
-| Lead time | [TBD] | none | pending |
-| Price / unit | [TBD] | none | pending |
+| Lead time (Ready Made) | "typically ready in 24 to 72 hours" | [TA-2026-12-04] | APPROVED Timothy 2026-12-04 |
+| Lead time (Custom) | "2 to 3 weeks for a fully custom award" | [TA-2026-12-04] | APPROVED Timothy 2026-12-04 |
+| Price (Ready Made) | "NGN 20,000 per award" (confirm: fixed or "from"; branding and delivery included?) | [TA-2026-12-04] | APPROVED Timothy 2026-12-04, wording pending |
+| Custom pricing | "quoted per brief; unit price drops as quantity rises; prototype before mass production" | [TA-2026-12-04] | APPROVED Timothy 2026-12-04 |
+| December cutoff | [TBD] | none | pending |
 
 ## Numbers to keep fuzzy
 
@@ -57,13 +60,13 @@ Not cleared until approved: Comicade, Lagos State Government, Ogun State Governm
 
 ## Proof caveats
 
-- All named proof is custom work. None of it proves Ready Made Awards delivery times or pricing. Do not imply it does.
+- All named proof is custom work. None of it proves Ready Made Awards delivery times or pricing. Do not imply it does. The 24 to 72 hour lead time is a stated fact [TA-2026-12-04], not a client result.
 
 ## Banned
 
 ### Banned angles
 - Calling Ready Made Awards "off-the-shelf" or "generic" (conflicts with public blog positioning). [BLOG]
-- Price or discount framing until pricing is approved.
+- Discount framing, or calling the line "cheap". Quote the approved price as stated; do not invent bundles or volume discounts for Ready Made Awards.
 
 ### Banned words and phrasing (company-specific)
 - "off-the-shelf"
