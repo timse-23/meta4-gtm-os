@@ -1,7 +1,7 @@
 # CLAUDE.md: Meta4 Solutions GTM Context OS
 
 ## Company
-Meta4 Solutions (createyourmeta-iv.com), launching "Ready-made Awards" for the Q4 / -ember season. [Fill in one line after research, with source.]
+Meta4 Solutions (createyourmeta-iv.com): Lagos product design studio that designs and manufactures awards, trophies and corporate gifts in Nigeria; launching Ready Made Awards (standardised, modular awards) for the -ember season. Sources: context/docs/research/2026-12-04-*.md
 
 ## How this folder works
 - `.claude/skills/`: reusable Claude skills for this GTM work. Read when a task matches a skill.

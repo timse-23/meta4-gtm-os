@@ -4,3 +4,6 @@
 *.xlsx
 .DS_Store
 .claude/settings.local.json
+
+# Internal docs stay local: this repo is public
+context/docs/research/*internal*
