@@ -15,6 +15,8 @@ Keep corporate HR as the primary segment, and run it as a two-cell experiment ag
 
 Why not lead with the others: brands running competitions (segment 3) mostly want statement trophies, which stay custom; B2G procurement is slow for a December window; schools are on holiday; IWD is in March.
 
+**Confirmed (Timothy, 2026-12-04):** run the test in batches of leads and compare before scaling. [TA-2026-12-04] Copy in both cells leads with end-of-year staff recognition (in Cell B, recognition at December award nights).
+
 Decision rule (HYPOTHESIS, set before launch): after [TBD] sends per cell, keep the cell with the higher positive reply rate as the January default and move the other to a smaller test. Volumes depend on sending capacity [TBD].
 
 Geography: Nigeria first, Lagos-led; West Africa possible. [WEB FAQ]

@@ -29,24 +29,25 @@ Framing decision (2026-12-04, Timothy): position Ready Made Awards as **fast-tra
 
 | Claim | Proposed phrasing | Source | Approved by / date |
 |---|---|---|---|
-| Made in Nigeria | "made from scratch in Nigeria to global standards, with no import costs or customs fees" | [WEB] | pending |
-| Consistent quality | "the same quality whether you order one or a hundred" | [WEB] (paraphrase of "Irrespective of order quantities...") | pending |
+| Made in Nigeria | "proudly made in Nigeria to global standards, with no import costs or customs fees" | [WEB], [TA-2026-12-04] | APPROVED Timothy 2026-12-04 |
+| Consistent quality | "the same quality whether you order one or a hundred" | [WEB] (paraphrase of "Irrespective of order quantities..."), [TA-2026-12-04] "high quality" | APPROVED Timothy 2026-12-04 |
 | MOQ (Ready Made) | "no minimum order: order one award or a hundred" | [TA-2026-12-04], [WEB FAQ] | APPROVED Timothy 2026-12-04 |
-| Red Bull | "4 custom trophies for Red Bull Half Court Lagos, delivered on a few days' notice" | [WEB], [BLOG] | pending |
-| Huawei | "functional Made-in-Nigeria souvenirs for Huawei Day Nigeria 2025" | [BLOG] (unit count is internal only) | pending |
-| Carry1st | "official creative manufacturing partner for the Carry1st Africa Cup 2026" | [BLOG] | pending |
-| UBA | "Map of Africa awards for UBA's 75th anniversary" | [BLOG] | pending |
+| Red Bull | "4 custom trophies for Red Bull Half Court Lagos, delivered on a few days' notice" | [WEB], [BLOG] | APPROVED Timothy 2026-12-04 |
+| Huawei | "functional Made-in-Nigeria souvenirs for Huawei Day Nigeria 2025" | [BLOG] (unit count is internal only) | APPROVED Timothy 2026-12-04 |
+| Carry1st | "official creative manufacturing partner for the Carry1st Africa Cup 2026" | [BLOG] | APPROVED Timothy 2026-12-04 |
+| UBA | "Map of Africa awards for UBA's 75th anniversary" | [BLOG] | APPROVED Timothy 2026-12-04 |
 | Lead time (Ready Made) | "typically ready in 24 to 72 hours" | [TA-2026-12-04] | APPROVED Timothy 2026-12-04 |
 | Lead time (Custom) | "2 to 3 weeks for a fully custom award" | [TA-2026-12-04] | APPROVED Timothy 2026-12-04 |
-| Price (Ready Made) | "NGN 20,000 per award" (confirm: fixed or "from"; branding and delivery included?) | [TA-2026-12-04] | APPROVED Timothy 2026-12-04, wording pending |
+| Price (Ready Made) | "NGN 20,000 per award, branding included" (fixed flat price per unit) | [TA-2026-12-04] | APPROVED Timothy 2026-12-04 |
+| Delivery | "delivery priced by address, or free pickup from our Victoria Island showroom" | [TA-2026-12-04] | APPROVED Timothy 2026-12-04 |
 | Custom pricing | "quoted per brief; unit price drops as quantity rises; prototype before mass production" | [TA-2026-12-04] | APPROVED Timothy 2026-12-04 |
-| December cutoff | [TBD] | none | pending |
+| Ordering over the holidays | No cutoff: production continues after the holidays. Do not promise delivery dates beyond the 24 to 72 hour lead time. | [TA-2026-12-04] | APPROVED Timothy 2026-12-04 |
 
 ## Numbers to keep fuzzy
 
 - Team size, staff names, registration details, internal stack, unit counts not on the public site. See the local-only internal doc.
 
-## Authorized social-proof names (PENDING)
+## Authorized social-proof names (APPROVED Timothy 2026-12-04, past clients)
 
 | Name | What it proves | Matches | Caveat |
 |---|---|---|---|
@@ -78,6 +79,10 @@ Not cleared until approved: Comicade, Lagos State Government, Ogun State Governm
 ## Voice notes
 
 - [TBD with Brand & Marketing]
+
+## Current campaign focus
+
+- End-of-year staff recognition (Timothy, 2026-12-04). [TA-2026-12-04]
 
 ## CTA ladder
 

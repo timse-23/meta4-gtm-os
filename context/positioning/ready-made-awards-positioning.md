@@ -20,7 +20,7 @@ Range: Ready Award Collection, Modular Awards (3D-printed base plus acrylic inse
 | For | Flagship galas, activations, statement trophies | Staff awards, long service, appreciation, recurring recognition |
 | Process | Research to production, prototypes | Pick a Meta4 design, add your branding, dispatch |
 | Lead time | 2 to 3 weeks [TA-2026-12-04] | 24 to 72 hours [TA-2026-12-04] |
-| Price | Quoted per brief; unit price falls with volume [TA-2026-12-04] | NGN 20,000 per award [TA-2026-12-04] |
+| Price | Quoted per brief; unit price falls with volume [TA-2026-12-04] | NGN 20,000 flat per award, branding included; delivery extra or free pickup in Victoria Island [TA-2026-12-04] |
 | Minimum order | None; prototype first [TA-2026-12-04] | None [TA-2026-12-04] |
 | Proof | Red Bull, UBA, Carry1st, Heirs [BLOG] | Same design team; no Ready Made-specific proof yet [TBD] |
 
@@ -45,4 +45,4 @@ The blog says off-the-shelf trophies are "being phased out" and signal "We just 
 
 ## -ember season angle (HYPOTHESIS on buyer behaviour; lead time and price are sourced)
 
-Sep to Dec brings end-of-year staff awards, long-service and appreciation events, AGMs and Christmas parties. HR teams run short of time for a custom project and fall back on generic trophies. Fast-track custom gives them Meta4 quality in that window: a custom project needs 2 to 3 weeks, Ready Made needs 24 to 72 hours, at NGN 20,000 per award. [TA-2026-12-04] Still needed: the last order date for December delivery [TBD].
+Sep to Dec brings end-of-year staff awards, long-service and appreciation events, AGMs and Christmas parties. HR teams run short of time for a custom project and fall back on generic trophies. Fast-track custom gives them Meta4 quality in that window: a custom project needs 2 to 3 weeks, Ready Made needs 24 to 72 hours, at NGN 20,000 per award. [TA-2026-12-04] There is no order cutoff: production continues after the holidays. [TA-2026-12-04] Copy for this push leads with end-of-year staff recognition.

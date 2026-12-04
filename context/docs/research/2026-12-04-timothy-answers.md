@@ -11,4 +11,11 @@ Cite as `[TA-2026-12-04]`. Given in chat in reply to the open questions after th
 6. **Sender:** Timothy Aderogba, GTM Systems / Operations Engineer, Meta4 Solutions.
 7. **Repo:** push the drafts to the public GitHub repo.
 
-Still unknown: last order date for December delivery (lead time suggests late December is possible, but the holiday production calendar is not confirmed) [TBD]; named competitors [TBD].
+## Follow-up answers (same day)
+
+1. NGN 20,000 is a fixed flat price per Ready Made award, branding included. Delivery is extra and depends on the address; pickup from the Meta4 showroom in Victoria Island, Lagos is free.
+2. No December order cutoff: production continues after the holidays. Copy for this push should focus on end-of-year staff recognition.
+3. Red Bull, UBA, Carry1st, Heirs and Huawei are past clients and approved as social proof. Approved claims: proudly made in Nigeria, high quality.
+4. Run the A/B test (or test campaigns) in batches of leads and compare before scaling.
+
+Still unknown: named competitors [TBD]. (The earlier December cutoff question is answered above: no cutoff.)
