@@ -1,6 +1,6 @@
 # Ready Made Awards: ICP (DRAFT, hypotheses to validate)
 
-Sources: [INT-DOC] (local only) and [WEB]/[BLOG] in `context/docs/research/`. Nothing here is validated by sales data yet. Next step: answer the open questions, then run `/signal-matrix` to produce `context/icp/signal-matrix.md`.
+Sources: [INT-DOC] (local only) and [WEB]/[BLOG] in `context/docs/research/`. Nothing here is validated by sales data yet. Signal matrix: `context/icp/signal-matrix.md` (2026-12-08, work in progress).
 
 **Decision (2026-12-04, Timothy): segment 1, corporate HR / People, is the first target for the -ember season push.**
 
