@@ -28,16 +28,21 @@ Root
 context/
 - `icp/ready-made-awards-icp-draft.md`: ICP hypotheses and the two-cell test (HR vs organisers).
 - `icp/signal-matrix.md`: segments x personas, buying signals with scores, workflow tracker (W1 to W6).
-- `positioning/ready-made-awards-positioning.md`: positioning, offer rows, competitors.
+- `positioning/positioning.md`: category, target customer, alternative, unique value, proof, positioning statement.
+- `positioning/value-proposition.md`: job, pain, gain and proof per persona.
+- `positioning/competitors.md`: competitor table, where Meta4 wins and loses, how to respond.
+- `positioning/ready-made-awards-positioning.md`: Ready Made Awards product detail (offer rows, custom vs Ready Made).
+- `messaging/messaging.md`: core message, four pillars with proof, persona angles, words to use and avoid.
 - `messaging/facts.md`: the only approved source of names, numbers and claims for copy.
+- `docs/case-studies.md`: every customer story found (cleared, public-not-cleared, unattributed quotes).
 - `docs/gtm-system.md`: end-to-end outbound system (12 steps, tools, decisions, four pillars).
 - `docs/research/2026-12-04-timothy-answers.md`: Timothy's answers on price, lead time, MOQ, sender, proof (cite as [TA-2026-12-04]).
 - `docs/research/2026-12-04-website-and-blog.md`: public site and blog capture ([WEB], [BLOG]).
 - `docs/research/2026-12-04-internal-context-doc.md`: internal doc, LOCAL ONLY (gitignored, never commit or send).
-- `brand-kit/`: empty (`.gitkeep`); brand kit not collected yet.
+- `brand-kit/brand.md`: tone of voice and key phrases from Meta4's own copy (logos, colours, fonts not collected yet).
 
 output/campaigns/
-- `campaign-strategy.md`: 22 campaign ideas (December horizon active, January on hold).
+- `campaign-strategy.md`: first list of 22 ideas (#1 to #22, January on hold), then v2: 19 ranked ideas (V2-01 to V2-19).
 - `2027-q1-brief.md`: Q1 2027 decisions and open questions.
 - `held-staff-awards-last-year/workflow-spec.md`: W1 spec, revision 2 (staff awards mid-December to January).
 

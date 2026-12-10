@@ -90,7 +90,7 @@ Four tests, each scored 1 (weak) to 5 (strong): **Reason** = clear buying reason
 
 | W # | Status | Workflow name | Mother intent | Signals | Cell | Persona | Industry | Company size | Channel | Launch date | Total leads | Clay URL | Copy URL |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| W1 | Spec approved (rev 2) | Staff awards, mid-December to January | Niche-specific: recurring awards event (+ hosting an event) | S1h, S2 (+S6 flag) | C1 | P1, P2 (P4 for 51-200) | S-A1 to S-A5 | 51+ | Email + LinkedIn | | | | |
+| W1 | Copy approved | Staff awards, mid-December to January | Niche-specific: recurring awards event (+ hosting an event) | S1h, S2 (+S6 flag) | C1 | P1, P2 (P4 for 51-200) | S-A1 to S-A5 | 51+ | Email + LinkedIn | | | | |
 | W2 | Planned | Upcoming Lagos awards gala | Hosting an event | S1o, S2 | C2 | P3, P4 | S-B1, S-B2 | Any | Email + LinkedIn | | | | |
 | W3 | Planned | New HR leader before year-end | New leadership | S4 (+S3 flag) | C1 / C3 | P1 | S-A1 to S-A5 | 200+ | Email + LinkedIn | | | | |
 | W4 | Planned | Lagos HR TAM: end-of-year awards | Mass sending | S7 | C3 | P1, P2 | S-A1 to S-A5 | 201-5,000 | Email | | | | |

@@ -1,6 +1,6 @@
 # Workflow spec: Staff awards, mid-December to January (W1, revision 2)
 
-**Status:** STRUCTURE-APPROVED 2026-12-10 (revision 2) · copy pending
+**Status:** COPY-APPROVED 2026-12-10 (structure revision 2)
 
 Source idea: #6 "Held staff awards last year" in `output/campaigns/campaign-strategy.md` (Tier 1), widened by Timothy on 2026-12-10 to cover staff award events in mid-to-late December or January, award categories beyond long service, and employers with 50+ staff. Cell C1, signals S1h and S2 in `context/icp/signal-matrix.md`. System rules: `context/docs/gtm-system.md`. Facts: `context/messaging/facts.md` only.
 
@@ -70,6 +70,8 @@ Persona use for the 51-200 band is INFERRED (many firms that size have no HR hea
 | 7 | `service_bands` | context-clause (only when Long Service is in #6) | Numbers matched by `\b(5\|10\|15\|20\|25\|30\|35)\s*years`, sorted, joined | list |
 | 8 | `proof_name` | context-clause | Lookup: banks, insurance, fintech = "UBA"; all others = "Red Bull, UBA and Carry1st" | text |
 | 9 | `signal_source` | context-clause | Set by source | press / linkedin |
+| 10 | `hq_in_lagos` | context-clause (picks "here in Lagos" vs "in Nigeria"; never routes) | Clay Find Company HQ city = Lagos | true / false |
+| 11 | `mockup_ready` | send gate (not a router) | Mockup file for the company exists (`mockup_url` not empty). Email 1 is held until true, because the copy says the design already exists | true / false |
 
 **Category regex (#3).** A category counts only next to the word "award", so "under the leadership of our MD" never matches:
 - `(long[- ]service|excellence|leadership|outstanding \w+|employee of the (year|quarter|month)|staff of the year|best \w+( \w+)?|most valuable \w+)\s+awards?`
@@ -119,6 +121,8 @@ Spec syntax `{{snake_case}}`; at export to Leadash each becomes `{{custom:<name>
 | `{{event_date}}` | AI `event_date` (upcoming rows) | R1, R2 (internal, drives step suppression, never in copy) |
 | `{{size_band}}` | Signal #4 | All (internal, recipient rules and reporting, never in copy) |
 | `{{source_url}}` | Article or post URL | All (internal, QA only, never in copy) |
+| `{{made_where}}` | Signal #10: true = "here in Lagos", false = "in Nigeria" | All |
+| `{{mockup_url}}` | Link to the company's mockup (logo on a Meta4 design, no recipient names) | All (internal, send gate and reply follow-up, never in cold copy) |
 
 Fixed offer facts (price, lead time, minimum, branding, delivery, made in Nigeria) come from `facts.md`, not from variables.
 
@@ -126,7 +130,7 @@ Fixed offer facts (price, lead time, minimum, branding, delivery, made in Nigeri
 
 - **Periodicity:** always-on through the window. Signal run twice weekly until 15 Jan 2027 (upcoming rows lose value fast), then weekly until 31 Jan 2027. Batches released as rows qualify. The workflow stops after 31 Jan 2027; reuse in 2027 is re-specced (Q1 plan on hold).
 - **Channel:** email + LinkedIn, both through Leadash (LinkedIn automation inside Leadash; steps to confirm once the MCP is authorized). Catch-all after re-verification: LinkedIn only.
-- **Sequence shape:** E1 day 1; LinkedIn connect day 2; E2 day 4; LinkedIn DM after the connection is accepted; E3 day 8.
+- **Sequence shape:** E1 day 1; LinkedIn connect day 2 (empty, no note); E2 day 4; LinkedIn DM 1 after the connection is accepted; E3 day 8; LinkedIn DM 2 three to five days after DM 1 (no DM 3). A reply on either channel pauses the other.
 - **Event-date rule (R1, R2):** a step is sent only if `event_date` minus the step's send date is at least 3 days (72 hours of production). Later steps are dropped, not delayed.
 - **Holidays:** no sends on 25 and 26 December or 1 January; a step due on those days moves to the next working day, subject to the event-date rule.
 - **Batches and test:** sent from at least 5 warmed inboxes. A/B: W1 `large` (201+) rows vs W4 control (201 to 5,000 staff), winner called at 100 delivered per cell; W1 `mid` (51-200) rows reported as a separate result. Bounce above 5% pauses the batch.
@@ -145,3 +149,102 @@ Fixed offer facts (price, lead time, minimum, branding, delivery, made in Nigeri
 - [x] Variables contract: every variable mapped to its source field
 - [x] Engine/ICP markers on every section
 - [x] Cadence and channel declared
+
+---
+
+## Copy (APPROVED Timothy 2026-12-10)
+
+Register: signal play. Facts: `context/messaging/facts.md` only (price, lead time "usually ready within 3 days", no minimum, same quality, pickup and delivery, "here in Lagos", UBA, Red Bull, Carry1st, pre-made design claim). Variables: from section 6 only. Send gate: Email 1 is held until `mockup_ready` = true for the company (a mockup takes under 10 minutes; studio confirmed it can keep up, Timothy 2026-12-10). Signature: name, company, website (title left off; layout to confirm in facts.md).
+
+### Email 1 (day 1, new thread)
+
+Subject: `{{{company}} staff awards|staff awards at {{company}}|this year's staff awards}`
+
+```
+{{first_name}},
+
+{{e1l1}}
+
+{We make|We design and make} awards {{made_where}} with your {branding|logo}, usually ready within 3 days, so {the order can wait|you can hold the order} until your list is final.
+
+{{social_proof}}
+
+I've designed an award for {{company}}. {Open to seeing it?|Want to see it?|Shall I send it over?}
+
+Timothy Aderogba
+Meta4 Solutions
+createyourmeta-iv.com
+```
+
+`{{e1l1}}` (no spintax; one variant per route):
++ R1: {{company}}'s {{award_categories}} awards are set for {{event_month}}, so I'd guess the winners are being chosen about now.
++ R2: {{company}}'s staff awards are set for {{event_month}}, and my guess is the winners get confirmed close to the day.
++ R3: If {{company}}'s {{award_categories}} awards fall in {{event_month}} again, this year's winners are probably being picked now.
++ R4: If {{company}}'s awards night falls in {{event_month}} again, it could be only a few weeks away.
++ R5: {{company}} already runs {{award_categories}} awards in {{event_month}}, so a small year-end round for this year's standouts may be on someone's list.
++ R6: Staff awards at {{company}} seem to come in {{event_month}}, so year end might call for something smaller, like a few awards for this year's standouts.
+FALLBACK (R0): {{company}} has recognised its people publicly before, so year-end awards may already be on your list.
+
+`{{made_where}}`:
++ hq_in_lagos = true: here in Lagos
+FALLBACK: in Nigeria
+
+`{{social_proof}}` (by `proof_name`):
++ Banks, insurance, fintech: We made the Map of Africa awards for UBA's 75th anniversary.
+FALLBACK: We've made awards and trophies for Red Bull, UBA and Carry1st.
+
+### Email 2 (day 4, same thread)
+
+```
+{{first_name}},
+
+Each award is NGN 20,000 with your branding included, and there's no minimum order, so {one award or a hundred|a short list or a long one} gets the same quality.
+
+Pickup from our Victoria Island showroom {costs nothing|is at no charge}; delivery is priced by address.
+
+{Would seeing the design help with sign-off?|Could the design help with sign-off?}
+
+Timothy
+```
+
+### Email 3 (day 8, same thread)
+
+```
+{{first_name}},
+
+{If someone else handles|If another team runs} the awards at {{company}}, who would be the right person?
+
+{Happy to send them the design instead.|I can send the design to them instead.}
+
+Timothy
+```
+
+### LinkedIn (via Leadash)
+
+- Connection request (day 2): empty, no note.
+- DM 1 (after the connection is accepted):
+  + R1, R2: {{first_name}}, are the awards for {{company}}'s {{event_month}} ceremony sorted, or still in planning?
+  + R3, R4: {{first_name}}, is {{company}}'s awards night happening in {{event_month}} again this year?
+  + R5, R6: {{first_name}}, is {{company}} doing anything for staff recognition before the year closes?
+  FALLBACK (R0): {{first_name}}, any plans for staff awards at {{company}} this year end?
+- DM 2 (3 to 5 days after DM 1): Asking because I've designed an award for {{company}}, made {{made_where}} and usually ready within 3 days. {Want to see it?|Happy to share it if useful.}
+
+### Sample (R1, Lagos-HQ bank; illustrative company and name)
+
+> Subject: Kestrel Bank staff awards
+>
+> Ngozi,
+>
+> Kestrel Bank's Long Service, Excellence and Leadership awards are set for January, so I'd guess the winners are being chosen about now.
+>
+> We make awards here in Lagos with your branding, usually ready within 3 days, so the order can wait until your list is final.
+>
+> We made the Map of Africa awards for UBA's 75th anniversary.
+>
+> I've designed an award for Kestrel Bank. Open to seeing it?
+>
+> Timothy Aderogba
+> Meta4 Solutions
+> createyourmeta-iv.com
+
+Before launch: final manual read against `knowledge-base/playbooks/copy-iron-laws.md`; at export, variables become `{{custom:<name>}}` in Leadash.

@@ -41,6 +41,10 @@ Framing decision (2026-12-04, Timothy): position Ready Made Awards as **fast-tra
 | Price (Ready Made) | "NGN 20,000 per award, branding included" (fixed flat price per unit) | [TA-2026-12-04] | APPROVED Timothy 2026-12-04 |
 | Delivery | "delivery priced by address, or free pickup from our Victoria Island showroom" | [TA-2026-12-04] | APPROVED Timothy 2026-12-04 |
 | Custom pricing | "quoted per brief; unit price drops as quantity rises; prototype before mass production" | [TA-2026-12-04] | APPROVED Timothy 2026-12-04 |
+| Made in Lagos | "here in Lagos" (for prospects headquartered in Lagos; others get "in Nigeria") | Timothy, 2026-12-10 (chat); Lagos studio and Victoria Island showroom [TA-2026-12-04] | APPROVED Timothy 2026-12-10 |
+| Lead time, short form | "usually ready within 3 days" (same fact as 24 to 72 hours; keep "usually", it is typical, not guaranteed) | Timothy, 2026-12-10 (chat), [TA-2026-12-04] | APPROVED Timothy 2026-12-10 |
+| Pre-made design claim | "I've designed an award for {{company}}. Open to seeing it?" Only true if the mockup for that company exists before Email 1 is sent; no send without it | Timothy, 2026-12-10 (chat) | APPROVED Timothy 2026-12-10, with the send rule |
+| Mockup offer | "a mockup design with your logo on it, at no cost": shows what Meta4 designed for them. Logo and generic text only; no recipient names until the order is final and the company sends the names. Write "at no cost" or "no charge", never "free" (spam trigger in copy-bans.yaml) | Timothy, 2026-12-10 (chat) | APPROVED Timothy 2026-12-10 |
 | Ordering over the holidays | No cutoff: production continues after the holidays. Do not promise delivery dates beyond the 24 to 72 hour lead time. | [TA-2026-12-04] | APPROVED Timothy 2026-12-04 |
 
 ## Numbers to keep fuzzy
