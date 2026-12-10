@@ -20,11 +20,11 @@
 | Clay | Signal sourcing (HTTP, Find Jobs, Find People, Find Companies, Google Maps), enrichment, AI columns, routing | Live (workspace access via `tools/rex`) |
 | Treg (MCP `treg`) | Pay-per-call data: LinkedIn, jobs, people, email find and verify | Connected in `.mcp.json`; sign-in and Nigeria coverage test pending |
 | Google News RSS | Press signals (S1) | Free, no account |
-| Leadash (MCP `leadash`) | Email sending, sequences, reply inbox | Connector added; authorization and inbox warm-up status pending |
+| Leadash (MCP `leadash`) | Email sending, sequences, LinkedIn automation, reply inbox | Connector in `.mcp.json`; endpoint answers "Authorization required" until Timothy authorizes via `/mcp`. At least 5 warmed inboxes ready (Timothy, 2026-12-10) |
 | MailReach | Inbox placement tests (`leadash-inbox-placement-test`) | Needs API key in `.env` and Python |
-| LinkedIn (Timothy's profile) | Connection requests and DMs | Manual for now; automation tool [TBD] |
-| Google Sheets | Interim CRM and reporting | Live |
-| CRM of record | Pipeline after a positive reply | [TBD, confirm with Timothy] |
+| LinkedIn (Timothy's profile) | Connection requests and DMs | Automated inside Leadash (Timothy, 2026-12-10); exact LinkedIn tools to confirm once the MCP is authorized |
+| HubSpot | CRM of record: contacts, companies, deals, pipeline | Chosen 2026-12-10; setup pending (claude.ai HubSpot connector needs authorization) |
+| Google Sheets | Stand-in CRM and reporting until HubSpot is set up | Live |
 
 ---
 
@@ -126,14 +126,14 @@
 |---|---|
 | Email found on the company's domain? | Yes: verify. Off-domain (likely former employer): discard. |
 | Verify result `valid` | Load to Leadash. |
-| `accept_all` / catch-all | Separate small batch with its own bounce watch, or LinkedIn-only. INFERRED rule. |
+| `accept_all` / catch-all | Flag `catch_all = true` and hold for re-verification with a second verifier (Treg or Clay) before loading. Still catch-all after re-check: LinkedIn-only touch. (Timothy, 2026-12-10) |
 | `invalid` or none found | LinkedIn-only touch, no email. |
 | Batch spend above the agreed budget? | Stop and ask Timothy before continuing (Treg repo rule). |
 
 ## 9. Sequence (email and LinkedIn)
 
 **What happens:** approved copy goes out in batches from warmed Leadash inboxes, with LinkedIn touches from Timothy.
-**Tools:** `/build-workflow-spec` (structure) then `/campaign-copy` (copy), `campaign-qa` (Option L, Leadash checks), `leadash-inbox-placement-test`, Leadash for sending, LinkedIn manual.
+**Tools:** `/build-workflow-spec` (structure) then `/campaign-copy` (copy), `campaign-qa` (Option L, Leadash checks), `leadash-inbox-placement-test`, Leadash for email sending and LinkedIn automation (at least 5 warmed inboxes; per-inbox daily limit [TBD] from Leadash settings).
 **Copy rules:** Leadash syntax `{a|b}` and `{{custom:field}}`; facts from `facts.md` only; no em dashes; no competitor names; no discount framing; sender Timothy Aderogba, GTM Systems / Operations Engineer, Meta4 Solutions.
 **Shape (INFERRED, set per spec):** signal-led: email day 1, LinkedIn connect day 2, email day 4, LinkedIn DM after accept, final email day 8. TAM: 3 emails, no LinkedIn.
 
@@ -165,7 +165,7 @@
 ## 11. CRM
 
 **What happens:** every opportunity and outcome is recorded once, so results feed back into targeting.
-**Tool:** Google Sheets as interim CRM (Pipeline tab); CRM of record [TBD].
+**Tool:** HubSpot is the CRM of record (companies, contacts, deals). Google Sheets (Pipeline tab) is the stand-in until HubSpot is set up; migrate the sheet into HubSpot when it is ready. Same fields and stages in both.
 **Fields:** company, person, workflow (W#), cell (C1 to C4), segment, signal, first touch date, reply type, stage, order value, quantity, award type (Ready Made / custom), delivery or pickup, outcome date.
 **Stages:** Replied > Designs sent > Quote / order sent > Deposit paid > Delivered > Repeat. (Deposit before production [WEB FAQ].)
 
@@ -188,8 +188,8 @@
 
 | Decision | Answer leads to |
 |---|---|
-| Bounce rate above the agreed ceiling [TBD, set with Timothy]? | Pause the batch; check step 8 verification and catch-all handling. |
-| Positive reply rate: signal cell beats TAM cell over [TBD] sends? | Shift volume to the winner; keep the other as a smaller test (ICP decision rule). |
+| Bounce rate above 5% on a batch or inbox (Timothy, 2026-12-10)? | Pause that batch or inbox the same day; check step 8 verification and catch-all handling; resume only after a clean re-verify. |
+| A/B: after 100 delivered emails per cell, does one cell have more positive replies? | Yes: shift volume to the winner and keep the other as a smaller test. Tie or both zero: run a second batch of 100 per cell before deciding. (Timothy set 50 to 100; 100 chosen because at 50 a single reply can flip the result.) |
 | A signal produced replies? | Raise its score in Matrix 2; build more on it. |
 | A signal produced none after a full batch? | Lower the score; kill it after [TBD] batches and record why. |
 | New objection or question in replies? | Add the answer to `context/messaging/` (objection handling) once Timothy approves. |
@@ -204,15 +204,18 @@ Outputs each week: entry in `work-log/YYYY-Www.md`, updated `knowledge-base/lear
 
 | Pillar | How the system meets it | Gaps |
 |---|---|---|
-| **Clean data** | One Companies table with dedupe order; domain match required; ICP gate before people search; verified emails only; suppression list checked at steps 5 and 10; facts only from `facts.md`. | CRM of record [TBD]; catch-all policy and bounce ceiling not yet set; Nigeria coverage of Treg untested. |
+| **Clean data** | One Companies table with dedupe order; domain match required; ICP gate before people search; verified emails only; catch-all flagged and re-verified; 5% bounce ceiling; suppression list checked at steps 5 and 10; facts only from `facts.md`; HubSpot as single CRM record. | HubSpot setup pending; Nigeria coverage of Treg untested. |
 | **Always-on signals** | S1 press and S2 LinkedIn run weekly; S3 jobs weekly; S4 new leaders monthly; H2 keyword sets (distributor awards, IWD) added to the same build. | Volumes [TBD]; S2 tool not confirmed (Treg vs Apify); signals run manually until Clay schedules are set. |
 | **Composable workflows** | One S1 build serves W1, W2 and H2 #13 by keyword swap; routing picks angle and proof by segment; same People and email steps for every workflow; specs and copy via skills. | Only W1 will have a spec at first; Clay schema registry (`save-clay-schema`) to be filled as tables are approved. |
-| **Tight feedback loops** | Same-day reply classification; Monday review with decision rules; results written back to Matrix 2 scores, personas, messaging and learnings. | Thresholds [TBD]; no CRM sync from Leadash yet (manual export); LinkedIn activity tracked by hand. |
+| **Tight feedback loops** | Same-day reply classification; Monday review with set thresholds (5% bounce, 100 delivered per A/B cell); results written back to Matrix 2 scores, personas, messaging and learnings. | No Leadash to HubSpot sync yet (manual export until both connectors are authorized); signal-kill threshold [TBD]. |
 
 ## Open items
 
-1. Timothy: authorize Treg and Leadash via `/mcp`; confirm sending inboxes and warm-up status.
-2. Timothy: confirm the CRM of record (or keep Google Sheets).
-3. Set the bounce ceiling, catch-all policy and the A/B decision volume.
-4. Choose the LinkedIn tool (manual or automated).
-5. Install Python and add the MailReach key to `.env` for placement tests.
+1. Timothy: authorize Treg and Leadash via `/mcp`; then confirm Leadash's LinkedIn tools and per-inbox daily limits.
+2. Set up HubSpot (pipeline stages and fields above); authorize the HubSpot connector; decide on a Leadash to HubSpot sync.
+3. Install Python and add the MailReach key to `.env` for placement tests.
+4. Number of batches before a silent signal is killed [TBD].
+
+## Decisions log
+
+- 2026-12-10 (Timothy): HubSpot as CRM, Google Sheets as stand-in; bounce ceiling 5%; catch-all flagged for re-verification; A/B winner after 50 to 100 emails (system uses 100 delivered per cell); LinkedIn automation inside Leadash; at least 5 warmed inboxes ready.

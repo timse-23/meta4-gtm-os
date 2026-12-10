@@ -51,6 +51,8 @@ Ordered broad to niche. Window: send by mid-December; many staff award nights fa
 
 ## H2: From January 2027 (other occasions and 2027 planning)
 
+> **ON HOLD (Timothy, 2026-12-10):** dive deeper and clarify expectations before any H2 idea is specced or built. The ideas below are a starting list for that discussion, not a plan.
+
 | # | Campaign name | Targeting level | Mother intent | Tier | List filters | AI strategy | Value proposition | Campaign overview |
 |---|---|---|---|---|---|---|---|---|
 | 11 | Belated year-end and Q1 staff awards | Broad | Mass sending campaigns | Tier 1: reuses H1 lists | Non-responders and "next year" replies from #1 to #6 | Reference the December thread | Save time | "Many teams hold staff awards in January once the year closes. Still planning yours?" Same offer. INFERRED timing; test small. |
