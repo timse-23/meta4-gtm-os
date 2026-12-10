@@ -85,7 +85,7 @@
 | Check | Pass | Fail leads to |
 |---|---|---|
 | HQ or major office in Lagos (H1); Nigeria (H2) | Continue | Park in "later geographies" list |
-| Headcount 200+ (HR cells); any size (organisers, agencies) | Continue | Drop from HR cells; agencies route to C4 |
+| Headcount 200+ (HR cells; W1 from 51+ by LinkedIn size range, Timothy 2026-12-10); any size (organisers, agencies) | Continue | Drop from HR cells; agencies route to C4 |
 | Industry in target list or organiser type | Continue | Drop, unless a strong event signal (then manual review) |
 | Not a competitor or award vendor | Continue | Drop |
 | Not on suppression list (unsubscribed, bounced, asked not to be contacted) | Continue | Drop permanently |

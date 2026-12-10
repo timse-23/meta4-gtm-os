@@ -18,6 +18,46 @@ Meta4 Solutions (createyourmeta-iv.com): Lagos product design studio that design
 - `weekly-priorities/`: one file per ISO week (YYYY-Www.md). Read at the start of every session.
 - `work-log/`: one file per ISO week, matching weekly-priorities. Append an entry after every change.
 
+## File index (update when a file is added, renamed or removed)
+
+Root
+- `CLAUDE.md`: this file. `README.md`: repo overview. `THIRD-PARTY.md`: licenses and credits (gtm-starter-kit, treg).
+- `.mcp.json`: MCP connectors (leadash, treg). `.gitignore`: keeps `.env`, internal research and Clay sessions out of Git.
+- `.env`: local secrets, gitignored, never committed.
+
+context/
+- `icp/ready-made-awards-icp-draft.md`: ICP hypotheses and the two-cell test (HR vs organisers).
+- `icp/signal-matrix.md`: segments x personas, buying signals with scores, workflow tracker (W1 to W6).
+- `positioning/ready-made-awards-positioning.md`: positioning, offer rows, competitors.
+- `messaging/facts.md`: the only approved source of names, numbers and claims for copy.
+- `docs/gtm-system.md`: end-to-end outbound system (12 steps, tools, decisions, four pillars).
+- `docs/research/2026-12-04-timothy-answers.md`: Timothy's answers on price, lead time, MOQ, sender, proof (cite as [TA-2026-12-04]).
+- `docs/research/2026-12-04-website-and-blog.md`: public site and blog capture ([WEB], [BLOG]).
+- `docs/research/2026-12-04-internal-context-doc.md`: internal doc, LOCAL ONLY (gitignored, never commit or send).
+- `brand-kit/`: empty (`.gitkeep`); brand kit not collected yet.
+
+output/campaigns/
+- `campaign-strategy.md`: 22 campaign ideas (December horizon active, January on hold).
+- `2027-q1-brief.md`: Q1 2027 decisions and open questions.
+- `held-staff-awards-last-year/workflow-spec.md`: W1 spec, revision 2 (staff awards mid-December to January).
+
+knowledge-base/
+- `playbooks/signal-matrix-framework.md`, `playbooks/workflow-anatomy.md`: targeting and workflow method (Mother Intent Catalog).
+- `playbooks/copy-frameworks.md`, `playbooks/copy-iron-laws.md`, `playbooks/linkedin-dm-frameworks.md`, `playbooks/copy-bans.yaml`: copy rules and frameworks.
+- `playbooks/clay/actions-data-credits.md`, `clay/expert.md`, `clay/formulas.md`, `clay/iron-laws.md`, `clay/prompts.md`: Clay reference.
+- `playbooks/templates/facts-template.md`: template behind facts.md.
+- `learnings/`: empty (`.gitkeep`); add after each result.
+
+meetings/: empty (`.gitkeep`).
+
+weekly-priorities/ and work-log/: `2026-W46.md`, `2026-W47.md`, `2026-W49.md`, `2026-W50.md` (no W48). Week 1 summary is at the top of `work-log/2026-W50.md`.
+
+.claude/skills/: one folder per skill listed under Skills below; each folder's `SKILL.md` lists its own scripts and references.
+
+tools/
+- `rex/`: Clay API client (`clay_*.py`), ClayLens extension (`claylens/`), table registry (`registry/INDEX.md`), templates, tests and setup docs (README, GETTING_STARTED, COOKIE_SETUP). Session files stay out of Git.
+- `crawl4ai/README.md`, `agent-browser/README.md`: setup notes.
+
 ## Rules
 - Cite a source for every company fact (link or file path in context/docs/research/).
 - Never invent numbers. If a number is unknown, write [TBD] and flag it.
