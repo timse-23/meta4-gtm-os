@@ -3,6 +3,10 @@
     "leadash": {
       "type": "http",
       "url": "https://www.leadash.com/api/mcp"
+    },
+    "treg": {
+      "type": "http",
+      "url": "https://treg.to/mcp/"
     }
   }
 }

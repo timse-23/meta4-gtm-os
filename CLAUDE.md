@@ -31,11 +31,12 @@ Meta4 Solutions (createyourmeta-iv.com): Lagos product design studio that design
 - Clay build: `campaign-contract` -> `design-clay-table-json` -> `import-clay-table` -> `save-clay-schema`; `build-clay` (build or audit a full workbook).
 - Clay cost and data: `calculate-costs`, `workspace-cost-audit`, `export-tables` (to local CSV, gitignored).
 - QA and deliverability: `campaign-qa` (Leadash via exports, Option L), `leadash-inbox-placement-test` (Leadash + MailReach; use this), `inbox-placement-test` (Bison original, reference only).
-- Research and visuals: `crawl4ai` (crawl sites to Markdown), `agent-browser` (drive a browser), `miro-gtm-flowchart` (needs Miro connected).
+- Research and visuals: `crawl4ai` (crawl sites to Markdown), `agent-browser` (drive a browser), `miro-gtm-flowchart` (needs Miro connected), `treg` (data and signal tools via the treg connector).
 
 ## Tools
 - Clay: enrichment, list building and AI columns. Most skills above run on it.
 - Leadash: cold email sending. MCP connector `leadash` (.mcp.json, https://www.leadash.com/api/mcp); authorize via /mcp. Syntax: `{a|b}` spintax, `{{custom:field}}` variables. Ask before any create, launch or send.
+- Treg: pay-per-call gateway to 4,300+ data tools (signals, enrichment, email find/verify). MCP connector `treg` (.mcp.json, https://treg.to/mcp/); authorize via /mcp. Skill: `treg`. No CLI install. Ask before any batch spend.
 - Google Sheets: shared lists and reporting.
 - `tools/rex/`: unofficial Clay API client (uses your browser session) plus the ClayLens cost extension. Keep session files out of Git.
 - `tools/crawl4ai/`, `tools/agent-browser/`: setup notes for the local crawler and browser tools.

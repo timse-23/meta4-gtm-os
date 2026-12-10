@@ -48,3 +48,7 @@ MIT License. The full license is in that folder's `LICENSE` file.
 |---|---|---|
 | [crawl4ai](https://github.com/unclecode/crawl4ai) | Apache License 2.0 | `tools/crawl4ai/README.md` |
 | [agent-browser](https://github.com/vercel-labs/agent-browser) | Apache License 2.0 | `tools/agent-browser/README.md` |
+
+## treg
+
+- `.claude/skills/treg/SKILL.md` is treg's operating guide (https://treg.to/skill.md), fetched 2026-12-10, with a Meta4 repo note added. treg is open source under Apache 2.0: https://github.com/superdesigndev/treg
