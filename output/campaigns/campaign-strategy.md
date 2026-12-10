@@ -51,7 +51,7 @@ Ordered broad to niche. Window: send by mid-December; many staff award nights fa
 
 ## H2: From January 2027 (other occasions and 2027 planning)
 
-> **ON HOLD (Timothy, 2026-12-10):** dive deeper and clarify expectations before any H2 idea is specced or built. The ideas below are a starting list for that discussion, not a plan.
+> **ON HOLD (Timothy, 2026-12-10):** clarifying expectations first. Decisions so far and open questions: `output/campaigns/2027-q1-brief.md`. The ideas below are a starting list, not a plan.
 
 | # | Campaign name | Targeting level | Mother intent | Tier | List filters | AI strategy | Value proposition | Campaign overview |
 |---|---|---|---|---|---|---|---|---|
