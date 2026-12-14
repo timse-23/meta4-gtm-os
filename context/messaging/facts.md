@@ -3,7 +3,7 @@
 > The ONLY source of names, numbers and claims for prospect-facing copy (`/campaign-copy` FACTS GATE). Anything not listed here renders as a placeholder, never from memory.
 > Approver for now: **Timothy Aderogba** [TA-2026-12-04]. Rows marked APPROVED came directly from him. Rows marked pending need his sign-off before outbound.
 
-**Last updated:** 2026-12-04 by Claude (price, lead time, MOQ and sender from [TA-2026-12-04]; rest drafted from [INT-DOC] and [WEB]/[BLOG], see `context/docs/research/`; [INT-DOC] is kept local only and is not in the public repo)
+**Last updated:** 2026-12-14 by Claude (glitter globes row); 2026-12-04 by Claude (price, lead time, MOQ and sender from [TA-2026-12-04]; rest drafted from [INT-DOC] and [WEB]/[BLOG], see `context/docs/research/`; [INT-DOC] is kept local only and is not in the public repo)
 
 ---
 
@@ -45,6 +45,7 @@ Framing decision (2026-12-04, Timothy): position Ready Made Awards as **fast-tra
 | Lead time, short form | "usually ready within 3 days" (same fact as 24 to 72 hours; keep "usually", it is typical, not guaranteed) | Timothy, 2026-12-10 (chat), [TA-2026-12-04] | APPROVED Timothy 2026-12-10 |
 | Pre-made design claim | "I've designed an award for {{company}}. Open to seeing it?" Only true if the mockup for that company exists before Email 1 is sent; no send without it | Timothy, 2026-12-10 (chat) | APPROVED Timothy 2026-12-10, with the send rule |
 | Mockup offer | "a mockup design with your logo on it, at no cost": shows what Meta4 designed for them. Logo and generic text only; no recipient names until the order is final and the company sends the names. Write "at no cost" or "no charge", never "free" (spam trigger in copy-bans.yaml) | Timothy, 2026-12-10 (chat) | APPROVED Timothy 2026-12-10 |
+| Glitter globes | "custom glitter globes, personalised with your company's {{branding}}". "Glitter globe" and "snow globe" name the same product; use either. Past proof: Nigeria's first locally made snow globe collection (Lekki Bridge, Danfo bus) for a cultural retailer [WEB] | Timothy, 2026-12-14 (chat; message cut off after "personalized with company", so the exact wording is [TBD]) | APPROVED Timothy 2026-12-14 (fact); phrasing pending |
 | Ordering over the holidays | No cutoff: production continues after the holidays. Do not promise delivery dates beyond the 24 to 72 hour lead time. | [TA-2026-12-04] | APPROVED Timothy 2026-12-04 |
 
 ## Numbers to keep fuzzy
