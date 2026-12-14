@@ -41,6 +41,7 @@ Framing decision (2026-12-04, Timothy): position Ready Made Awards as **fast-tra
 | Price (Ready Made) | "NGN 20,000 per award, branding included" (fixed flat price per unit) | [TA-2026-12-04] | APPROVED Timothy 2026-12-04 |
 | Delivery | "delivery priced by address, or free pickup from our Victoria Island showroom" | [TA-2026-12-04] | APPROVED Timothy 2026-12-04 |
 | Custom pricing | "quoted per brief; unit price drops as quantity rises; prototype before mass production" | [TA-2026-12-04] | APPROVED Timothy 2026-12-04 |
+| Partner discounts | Partners (for example event agencies reselling or referring Meta4) may get discounts, subject to internal team agreement. Terms and amounts [TBD] until agreed | Timothy, 2026-12-14 (chat) | APPROVED Timothy 2026-12-14, terms pending internal agreement |
 | Custom discounts and bundles (2027) | Custom quotes and offers for 2027 may include discounts and bundles (for example several products across the year, or bulk custom orders). Amounts set per quote [TBD] | Timothy, 2026-12-14 (chat) | APPROVED Timothy 2026-12-14 |
 | Made in Lagos | "here in Lagos" (for prospects headquartered in Lagos; others get "in Nigeria") | Timothy, 2026-12-10 (chat); Lagos studio and Victoria Island showroom [TA-2026-12-04] | APPROVED Timothy 2026-12-10 |
 | Lead time, short form | "usually ready within 3 days" (same fact as 24 to 72 hours; keep "usually", it is typical, not guaranteed) | Timothy, 2026-12-10 (chat), [TA-2026-12-04] | APPROVED Timothy 2026-12-10 |
