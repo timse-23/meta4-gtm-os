@@ -41,6 +41,7 @@ Framing decision (2026-12-04, Timothy): position Ready Made Awards as **fast-tra
 | Price (Ready Made) | "NGN 20,000 per award, branding included" (fixed flat price per unit) | [TA-2026-12-04] | APPROVED Timothy 2026-12-04 |
 | Delivery | "delivery priced by address, or free pickup from our Victoria Island showroom" | [TA-2026-12-04] | APPROVED Timothy 2026-12-04 |
 | Custom pricing | "quoted per brief; unit price drops as quantity rises; prototype before mass production" | [TA-2026-12-04] | APPROVED Timothy 2026-12-04 |
+| Custom discounts and bundles (2027) | Custom quotes and offers for 2027 may include discounts and bundles (for example several products across the year, or bulk custom orders). Amounts set per quote [TBD] | Timothy, 2026-12-14 (chat) | APPROVED Timothy 2026-12-14 |
 | Made in Lagos | "here in Lagos" (for prospects headquartered in Lagos; others get "in Nigeria") | Timothy, 2026-12-10 (chat); Lagos studio and Victoria Island showroom [TA-2026-12-04] | APPROVED Timothy 2026-12-10 |
 | Lead time, short form | "usually ready within 3 days" (same fact as 24 to 72 hours; keep "usually", it is typical, not guaranteed) | Timothy, 2026-12-10 (chat), [TA-2026-12-04] | APPROVED Timothy 2026-12-10 |
 | Pre-made design claim | "I've designed an award for {{company}}. Open to seeing it?" Only true if the mockup for that company exists before Email 1 is sent; no send without it | Timothy, 2026-12-10 (chat) | APPROVED Timothy 2026-12-10, with the send rule |
@@ -72,7 +73,8 @@ Not cleared until approved: Comicade, Lagos State Government, Ogun State Governm
 
 ### Banned angles
 - Calling Ready Made Awards "off-the-shelf" or "generic" (conflicts with public blog positioning). [BLOG]
-- Discount framing, or calling the line "cheap". Quote the approved price as stated; do not invent bundles or volume discounts for Ready Made Awards.
+- Discount framing in cold copy, or calling the line "cheap". Quote the approved Ready Made price as stated; do not invent bundles or volume discounts for Ready Made Awards.
+- Exception (APPROVED Timothy 2026-12-14): discounts and bundles may be offered in custom quotes and offers for 2027, because corporates often order custom products in bulk. Amounts are set per quote [TBD]; never state a discount figure in copy unless it is added to this file.
 
 ### Banned words and phrasing (company-specific)
 - "off-the-shelf"

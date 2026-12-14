@@ -34,7 +34,7 @@ Designed, crafted, branded, recognition, made in Nigeria, global standards, same
 | Avoid | Why |
 |---|---|
 | "off-the-shelf", "generic", "catalogue trophy" (for Meta4) | The blog argues against them [BLOG: custom-awards-vs-off-the-shelf] |
-| "cheap", "discount", "bulk" | Conflicts with the quality stance; blog mocks bulk "Ojuelegba" orders [BLOG] |
+| "cheap", "discount", "bulk" (in cold copy) | Conflicts with the quality stance; blog mocks bulk "Ojuelegba" orders [BLOG]. Exception: custom quotes and 2027 offers may include discounts and bundles (Timothy, 2026-12-14); present them in the quote, not as the cold hook |
 | Competitor names, "Mushin", "Shomolu" | No comparative claims; competitors not researched [TA] |
 | Delivery-date promises beyond 24 to 72 hours | Production continues after the holidays but no date is promised [TA] |
 | Em dashes | Repo rule; two site testimonials contain them and must be re-punctuated before reuse [WEB] |

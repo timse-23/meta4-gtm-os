@@ -136,7 +136,7 @@
 
 **What happens:** approved copy goes out in batches from warmed Leadash inboxes, with LinkedIn touches from Timothy.
 **Tools:** `/build-workflow-spec` (structure) then `/campaign-copy` (copy), `campaign-qa` (Option L, Leadash checks), `leadash-inbox-placement-test`, Leadash for email sending and LinkedIn automation (Meta4 sending pool: award.com.ng, metai.com.ng, creatv.com.ng; 30 a day per inbox in Leadash).
-**Copy rules:** Leadash syntax `{a|b}` and `{{custom:field}}`; facts from `facts.md` only; no em dashes; no competitor names; no discount framing; sender Timothy Aderogba, GTM Systems / Operations Engineer, Meta4 Solutions.
+**Copy rules:** Leadash syntax `{a|b}` and `{{custom:field}}`; facts from `facts.md` only; no em dashes; no competitor names; no discount framing in cold copy (custom quotes and 2027 offers may include discounts and bundles, Timothy 2026-12-14); sender Timothy Aderogba, GTM Systems / Operations Engineer, Meta4 Solutions.
 **Shape (INFERRED, set per spec):** signal-led: email day 1, LinkedIn connect day 2, email day 4, LinkedIn DM after accept, final email day 8. TAM: 3 emails, no LinkedIn.
 
 | Decision | Answer leads to |
