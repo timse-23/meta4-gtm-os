@@ -53,6 +53,9 @@ knowledge-base/
 - `playbooks/templates/facts-template.md`: template behind facts.md.
 - `learnings/`: empty (`.gitkeep`); add after each result.
 
+diagrams/
+- `gtm-system.svg`: layout of the Miro board "Meta4 Solutions GTM System" (https://miro.com/app/board/uXjVEEX9WEM=/), drawn from `context/docs/gtm-system.md`.
+
 meetings/: empty (`.gitkeep`).
 
 weekly-priorities/ and work-log/: `2026-W46.md`, `2026-W47.md`, `2026-W49.md`, `2026-W50.md` (no W48). Week 1 summary is at the top of `work-log/2026-W50.md`.

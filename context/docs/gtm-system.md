@@ -4,6 +4,8 @@
 **Built from:** `context/icp/signal-matrix.md`, `context/icp/ready-made-awards-icp-draft.md`, `context/positioning/`, `context/messaging/facts.md`, `output/campaigns/campaign-strategy.md`, `CLAUDE.md`.
 **Scope:** cold outbound for Ready Made Awards (Lagos first), email and LinkedIn. INFERRED = a design choice not yet proven by results. [TBD] = unknown, to fill after first runs. No volume or rate below is a measured result.
 
+**Miro board:** [Meta4 Solutions GTM System](https://miro.com/app/board/uXjVEEX9WEM=/) (flow chart of the 12 steps below, drawn 2026-12-10; layout source in `diagrams/gtm-system.svg`).
+
 ## The flow at a glance
 
 ```
@@ -20,9 +22,9 @@
 | Clay | Signal sourcing (HTTP, Find Jobs, Find People, Find Companies, Google Maps), enrichment, AI columns, routing | Live (workspace access via `tools/rex`) |
 | Treg (MCP `treg`) | Pay-per-call data: LinkedIn, jobs, people, email find and verify | Connected in `.mcp.json`; sign-in and Nigeria coverage test pending |
 | Google News RSS | Press signals (S1) | Free, no account |
-| Leadash (MCP `leadash`) | Email sending, sequences, LinkedIn automation, reply inbox | Connector in `.mcp.json`; endpoint answers "Authorization required" until Timothy authorizes via `/mcp`. At least 5 warmed inboxes ready (Timothy, 2026-12-10) |
+| Leadash (MCP `leadash`) | Email sending, sequences, LinkedIn automation, reply inbox | Connected 2026-12-10. Meta4 sending pool: award.com.ng, metai.com.ng, creatv.com.ng |
 | MailReach | Inbox placement tests (`leadash-inbox-placement-test`) | Needs API key in `.env` and Python |
-| LinkedIn (Timothy's profile) | Connection requests and DMs | Automated inside Leadash (Timothy, 2026-12-10); exact LinkedIn tools to confirm once the MCP is authorized |
+| LinkedIn (Timothy's profile) | Connection requests and DMs | Connected in Leadash Prospector 2026-12-10 (warm-up week 1: 10 invites a day, 25 a week, 20 messages a day) |
 | HubSpot | CRM of record: contacts, companies, deals, pipeline | Chosen 2026-12-10; setup pending (claude.ai HubSpot connector needs authorization) |
 | Google Sheets | Stand-in CRM and reporting until HubSpot is set up | Live |
 
@@ -133,7 +135,7 @@
 ## 9. Sequence (email and LinkedIn)
 
 **What happens:** approved copy goes out in batches from warmed Leadash inboxes, with LinkedIn touches from Timothy.
-**Tools:** `/build-workflow-spec` (structure) then `/campaign-copy` (copy), `campaign-qa` (Option L, Leadash checks), `leadash-inbox-placement-test`, Leadash for email sending and LinkedIn automation (at least 5 warmed inboxes; per-inbox daily limit [TBD] from Leadash settings).
+**Tools:** `/build-workflow-spec` (structure) then `/campaign-copy` (copy), `campaign-qa` (Option L, Leadash checks), `leadash-inbox-placement-test`, Leadash for email sending and LinkedIn automation (Meta4 sending pool: award.com.ng, metai.com.ng, creatv.com.ng; 30 a day per inbox in Leadash).
 **Copy rules:** Leadash syntax `{a|b}` and `{{custom:field}}`; facts from `facts.md` only; no em dashes; no competitor names; no discount framing; sender Timothy Aderogba, GTM Systems / Operations Engineer, Meta4 Solutions.
 **Shape (INFERRED, set per spec):** signal-led: email day 1, LinkedIn connect day 2, email day 4, LinkedIn DM after accept, final email day 8. TAM: 3 emails, no LinkedIn.
 
@@ -211,11 +213,12 @@ Outputs each week: entry in `work-log/YYYY-Www.md`, updated `knowledge-base/lear
 
 ## Open items
 
-1. Timothy: authorize Treg and Leadash via `/mcp`; then confirm Leadash's LinkedIn tools and per-inbox daily limits.
+1. Timothy: authorize Treg via `/mcp` (Leadash, LinkedIn and Miro are connected).
 2. Set up HubSpot (pipeline stages and fields above); authorize the HubSpot connector; decide on a Leadash to HubSpot sync.
-3. Install Python and add the MailReach key to `.env` for placement tests.
+3. Add the MailReach key to `.env` for placement tests (Python installed 2026-12-11).
 4. Number of batches before a silent signal is killed [TBD].
 
 ## Decisions log
 
 - 2026-12-10 (Timothy): HubSpot as CRM, Google Sheets as stand-in; bounce ceiling 5%; catch-all flagged for re-verification; A/B winner after 50 to 100 emails (system uses 100 delivered per cell); LinkedIn automation inside Leadash; at least 5 warmed inboxes ready.
+- 2026-12-10 (Timothy): Meta4 sends only from award.com.ng, metai.com.ng and creatv.com.ng inboxes in Leadash; chuks@ and manuella@ metai.com.ng are lower priority (overflow). Other workspace inboxes are not used for Meta4. Leadash MCP connected; no LinkedIn account in Leadash yet.

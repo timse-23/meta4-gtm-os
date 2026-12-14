@@ -133,7 +133,8 @@ Fixed offer facts (price, lead time, minimum, branding, delivery, made in Nigeri
 - **Sequence shape:** E1 day 1; LinkedIn connect day 2 (empty, no note); E2 day 4; LinkedIn DM 1 after the connection is accepted; E3 day 8; LinkedIn DM 2 three to five days after DM 1 (no DM 3). A reply on either channel pauses the other.
 - **Event-date rule (R1, R2):** a step is sent only if `event_date` minus the step's send date is at least 3 days (72 hours of production). Later steps are dropped, not delayed.
 - **Holidays:** no sends on 25 and 26 December or 1 January; a step due on those days moves to the next working day, subject to the event-date rule.
-- **Batches and test:** sent from at least 5 warmed inboxes. A/B: W1 `large` (201+) rows vs W4 control (201 to 5,000 staff), winner called at 100 delivered per cell; W1 `mid` (51-200) rows reported as a separate result. Bounce above 5% pauses the batch.
+- **Sending pool (Timothy, 2026-12-10):** Meta4 domains only. Priority 1 (signed Timothy): timothy@award.com.ng, tim@award.com.ng, create@award.com.ng, timothy@metai.com.ng, timothy@creatv.com.ng, tim@creatv.com.ng (6 inboxes, 30 a day each in Leadash). Priority 2, overflow only: chuks@metai.com.ng, manuella@metai.com.ng; the signature must match the inbox owner, so these need their own approved sender line in facts.md before use. No other Leadash inboxes for Meta4.
+- **Batches and test:** sent from the pool above (at least 5 warmed inboxes). A/B: W1 `large` (201+) rows vs W4 control (201 to 5,000 staff), winner called at 100 delivered per cell; W1 `mid` (51-200) rows reported as a separate result. Bounce above 5% pauses the batch.
 - **Batch order:** R1, R2, R3, R4, R0, R5, R6.
 
 ## Definition of done
