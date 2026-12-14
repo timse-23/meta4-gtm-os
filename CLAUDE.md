@@ -58,7 +58,7 @@ diagrams/
 
 meetings/: empty (`.gitkeep`).
 
-weekly-priorities/ and work-log/: `2026-W46.md`, `2026-W47.md`, `2026-W49.md`, `2026-W50.md` (no W48). Week 1 summary is at the top of `work-log/2026-W50.md`.
+weekly-priorities/ and work-log/: `2026-W46.md`, `2026-W47.md`, `2026-W49.md`, `2026-W50.md` (no W48); work-log also has `2026-W51.md`. Week 1 summary is at the top of `work-log/2026-W50.md`.
 
 .claude/skills/: one folder per skill listed under Skills below; each folder's `SKILL.md` lists its own scripts and references.
 
@@ -86,5 +86,6 @@ tools/
 - Leadash: cold email sending. MCP connector `leadash` (.mcp.json, https://www.leadash.com/api/mcp); authorize via /mcp. Syntax: `{a|b}` spintax, `{{custom:field}}` variables. Ask before any create, launch or send.
 - Treg: pay-per-call gateway to 4,300+ data tools (signals, enrichment, email find/verify). MCP connector `treg` (.mcp.json, https://treg.to/mcp/); authorize via /mcp. Skill: `treg`. No CLI install. Ask before any batch spend.
 - Google Sheets: shared lists and reporting.
+- Claude Docs: "Meta4 GTM OS" (https://claude.ai/artifact/HQ2Zh5ibVXjE3jBj67btfs), a read copy of every file in `context/` and `output/` (research excluded), one tab per file, as of commit 282fe66. GitHub stays the source of truth; re-sync after edits. Notion and Google Docs were not connected on 2026-12-14.
 - `tools/rex/`: unofficial Clay API client (uses your browser session) plus the ClayLens cost extension. Keep session files out of Git.
 - `tools/crawl4ai/`, `tools/agent-browser/`: setup notes for the local crawler and browser tools.
