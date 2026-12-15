@@ -45,6 +45,7 @@ output/campaigns/
 - `campaign-strategy.md`: first list of 22 ideas (#1 to #22, January on hold), then v2: 19 ranked ideas (V2-01 to V2-19).
 - `2027-q1-brief.md`: Q1 2027 decisions and open questions.
 - `held-staff-awards-last-year/workflow-spec.md`: W1 spec, revision 2 (staff awards mid-December to January).
+- `held-staff-awards-last-year/clay-build.md`: W1 Clay build log (workbook, tables, views, waterfall, signal results, open items); `signals/`: Google News fetch and Claude's event readings, 2026-12-15.
 
 knowledge-base/
 - `playbooks/signal-matrix-framework.md`, `playbooks/workflow-anatomy.md`: targeting and workflow method (Mother Intent Catalog).
@@ -64,6 +65,7 @@ weekly-priorities/ and work-log/: `2026-W46.md`, `2026-W47.md`, `2026-W49.md`, `
 
 tools/
 - `rex/`: Clay API client (`clay_*.py`), ClayLens extension (`claylens/`), table registry (`registry/INDEX.md`), templates, tests and setup docs (README, GETTING_STARTED, COOKIE_SETUP). Session files stay out of Git.
+- `signals/w1_google_news.py`: W1 Google News RSS fetch (signal S1h), runs outside Clay.
 - `crawl4ai/README.md`, `agent-browser/README.md`: setup notes.
 
 ## Rules

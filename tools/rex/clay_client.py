@@ -501,7 +501,11 @@ API_ROW_WRITE_LIMIT = 2
 # Add your own workspaces here (the id is the number in app.clay.com/workspaces/<id>/...), e.g.
 #     123456: "legacy",   # main workspace, old plan
 #     234567: "actions",  # new Clay plan
-WORKSPACE_BILLING: dict = {}
+WORKSPACE_BILLING: dict = {
+    # Meta4 "Tim's Workspace": Clay Free plan (billingPlanType postPricingChange2026Free),
+    # 100 credits + 500 actions a month (Timothy, 2026-12-15). Claygent disabled on this plan.
+    1378457: "actions",
+}
 
 
 def workspace_billing(workspace_id) -> str:
