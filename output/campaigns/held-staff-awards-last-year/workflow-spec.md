@@ -17,7 +17,7 @@ Catalog: Niche-specific play, named as a new intent "recurring internal awards e
 ## 2. Inclusion / exclusion [ICP]
 
 **Include**
-- ICP box: HQ or major office in Lagos; LinkedIn company size range 51-200 or above (LinkedIn's bands start at 51); segments S-A1 to S-A5 (banks, insurance and fintech; telcos and tech; FMCG and manufacturing; energy; professional services and mid-size groups).
+- ICP box: HQ or major office in Lagos; LinkedIn company size range 51-200 or above (LinkedIn's bands start at 51); segments S-A1 to S-A5 (banks, insurance and fintech; telcos and tech; FMCG and manufacturing; energy; professional services and mid-size groups). Companies with a staff-awards signal are included even outside these segments (newspapers, schools, aviation, farming, construction; Timothy, 2026-12-15), one row per domain.
 - Trigger: a press article or LinkedIn post about the company's own internal staff recognition event, either:
   - **upcoming:** event dated 15 Dec 2026 to 31 Jan 2027 AND at least 5 days after the planned E1 send date (72 hours of production plus reply and delivery time); or
   - **past:** event held within the last **24 months** (covers the 2024/25 and 2025/26 December to January seasons).
@@ -27,6 +27,8 @@ Catalog: Niche-specific play, named as a new intent "recurring internal awards e
 |---|---|---|---|
 | 201+ (`large`) | P1 Head of HR / People, HR Manager, HRBP | P2 Internal Comms or Admin Manager | 3 |
 | 51-200 (`mid`) | P1 HR lead if an HR title exists | else P4 Founder / MD / GM, then P2 Admin Manager | 2 |
+
+Cap confirmed by Timothy 2026-12-15: 3 per company for 201+, 2 for 51-200. Within a company: priority, then seniority, one row per person.
 
 Persona use for the 51-200 band is INFERRED (many firms that size have no HR head and the owner signs off).
 
