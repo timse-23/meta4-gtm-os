@@ -2,11 +2,11 @@
 
 **Status:** BUILT 2026-12-15 (structure, lists, press and LinkedIn signals). Email waterfall run on W1 Recipients: 13 of 25 have a validated work email. No copy columns yet.
 
-Spec: [workflow-spec.md](workflow-spec.md). Clay workspace 1378457 (Free plan: 100 credits, 500 actions a month; Claygent disabled). Folder "Meta4 GTM" (`f_0tq34b5nBPswayHJsi9`).
+Spec: [workflow-spec.md](workflow-spec.md). Clay workspace 1378457 (Free plan boosted by the Clay GTME Cohort through Treford Academy: 30,700 credits and 50,500 actions on 2026-12-15; Claygent disabled). Folder "Meta4 GTM" (`f_0tq34b5nBPswayHJsi9`).
 
 Workbook: **Meta4 | W1 Staff Awards | 2026-12-15** (`wb_0tq3ese9pmjYFdVvpAS`). Auto-run is off on every table. The workbook description in Clay holds the operator guide.
 
-Spend for the whole build: the structure, lists, lookups and routing cost **0 credits, 0 actions**. The email waterfall on 25 rows moved the API balances from 30,700 to 30,693.1 (credits) and from 50,500 to 50,468 (actions); the units are unconfirmed (probably hundredths). Treg (LinkedIn post search, outside Clay): 11 calls, **USD 0.0144** of the USD 1.00 balance.
+Spend for the whole build: the structure, lists, lookups and routing cost **0 credits, 0 actions**. The email waterfall on 25 rows cost **6.9 credits and 32 actions** (balances 30,700 to 30,693.1 credits and 50,500 to 50,468 actions; whole units, confirmed by Timothy 2026-12-16). That is about 0.28 credits and 1.3 actions a row, or about 0.53 credits and 2.5 actions per valid email. Treg (LinkedIn post search, outside Clay): 11 calls, **USD 0.0144** of the USD 1.00 balance.
 
 ## Tables, in flow order
 

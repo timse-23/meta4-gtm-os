@@ -503,7 +503,8 @@ API_ROW_WRITE_LIMIT = 2
 #     234567: "actions",  # new Clay plan
 WORKSPACE_BILLING: dict = {
     # Meta4 "Tim's Workspace": Clay Free plan (billingPlanType postPricingChange2026Free),
-    # 100 credits + 500 actions a month (Timothy, 2026-12-15). Claygent disabled on this plan.
+    # boosted by the Clay GTME Cohort (Treford Academy): 30,700 credits + 50,500 actions
+    # on 2026-12-15 (Timothy, 2026-12-16). Claygent disabled on this plan.
     1378457: "actions",
 }
 
