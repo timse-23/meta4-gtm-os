@@ -21,6 +21,7 @@ Catalog: Niche-specific play, named as a new intent "recurring internal awards e
 - Trigger: a press article or LinkedIn post about the company's own internal staff recognition event, either:
   - **upcoming:** event dated 15 Dec 2026 to 31 Jan 2027 AND at least 5 days after the planned E1 send date (72 hours of production plus reply and delivery time); or
   - **past:** event held within the last **24 months** (covers the 2024/25 and 2025/26 December to January seasons).
+  - **Past events stay targetable next year** (Timothy, 2026-12-17): a company whose staff awards are already done this season is not dropped. It stays in the list and is contacted again before next year's edition, ahead of its `{{event_month}}`. Lead time [TBD]. The routes and angles above are unchanged; a separate next-year follow-up step (timing and copy) still needs to be specced and approved.
 - Recipient by size band:
 
 | Size band | Primary | Secondary | Max per company |
