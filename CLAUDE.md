@@ -45,7 +45,7 @@ output/campaigns/
 - `campaign-strategy.md`: first list of 22 ideas (#1 to #22, January on hold), then v2: 19 ranked ideas (V2-01 to V2-19).
 - `2027-q1-brief.md`: Q1 2027 decisions and open questions.
 - `held-staff-awards-last-year/workflow-spec.md`: W1 spec, revision 2 (staff awards mid-December to January).
-- `held-staff-awards-last-year/clay-build.md`: W1 Clay build log (workbook, tables, views, waterfall, signal results, open items); `signals/`: Google News fetch, Claude's event readings and LinkedIn (Treg) readings, 2026-12-15.
+- `held-staff-awards-last-year/week2b-audience-build.md`: Week 2B Audience segments and Workflow build guide and log. `held-staff-awards-last-year/clay-build.md`: W1 Clay build log (workbook, tables, views, waterfall, signal results, open items); `signals/`: Google News fetch, Claude's event readings and LinkedIn (Treg) readings, 2026-12-15.
 
 knowledge-base/
 - `playbooks/signal-matrix-framework.md`, `playbooks/workflow-anatomy.md`: targeting and workflow method (Mother Intent Catalog).
